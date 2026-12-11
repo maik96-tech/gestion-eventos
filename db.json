@@ -1,0 +1,54 @@
+{
+  "events": [
+    {
+      "title": "Conferencia de Inteligencia Artificial",
+      "type": "Conferencia",
+      "date": "2026-12-18",
+      "place": "Auditorio Central",
+      "capacity": 150,
+      "description": "Aplicaciones de la IA en la ingeniería.",
+      "id": 1
+    },
+    {
+      "id": 2,
+      "title": "Taller de React desde cero",
+      "type": "Taller",
+      "date": "2026-12-20",
+      "place": "Laboratorio 3",
+      "capacity": 2,
+      "description": "Componentes, rutas y consumo de APIs."
+    }
+  ],
+  "participants": [
+    {
+      "id": 1,
+      "name": "Ana Torres",
+      "email": "ana.torres@continental.edu.pe",
+      "role": "Estudiante"
+    },
+    {
+      "id": 2,
+      "name": "Luis Quispe",
+      "email": "luis.quispe@continental.edu.pe",
+      "role": "Docente"
+    },
+    {
+      "id": 3,
+      "name": "María Huamán",
+      "email": "maria.huaman@continental.edu.pe",
+      "role": "Estudiante"
+    }
+  ],
+  "enrollments": [
+    {
+      "id": 1,
+      "eventId": 2,
+      "participantId": 1
+    },
+    {
+      "eventId": 2,
+      "participantId": 3,
+      "id": 2
+    }
+  ]
+}
